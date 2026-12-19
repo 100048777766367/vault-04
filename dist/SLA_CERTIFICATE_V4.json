@@ -1,6 +1,6 @@
 {
-    "epoch": 163,
-    "merkle_cid": "e1ad72c721fe059cd03d8768a014638d6d8f79590eb1c948178cdb2c847e324c5fa410c9fc370e15dc7f53d8de96a615f4eaf7f98642363e7bdf3ec9d37b8493",
+    "epoch": 164,
+    "merkle_cid": "d2274233b029c12609acb0c3f759f7d1073d70741c2078eac9be358f99a85f58067a18904d735557e3f65b938fc52d9eb52480c27928aa3cd738f8682718a7b0",
     "discovered_ancestors": [
         "100048777766367/vault",
         "100048777766367/vault-01",
@@ -9,5 +9,5 @@
     ],
     "tensor_dimension": "4^4",
     "purity_level": "99.99999%",
-    "timestamp": 1797658160
+    "timestamp": 1797690190
 }
